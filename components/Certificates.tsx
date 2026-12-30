@@ -1,6 +1,23 @@
-import { Award, BadgeCheck, Trophy } from "lucide-react";
-import { awards, certificates } from "@/content/portfolio";
+import { Award, BadgeCheck, ScrollText, Trophy } from "lucide-react";
+import {
+  awards,
+  certificates,
+  otherCertificates,
+  type Certificate,
+} from "@/content/portfolio";
 import { Section, SectionHeading } from "./Section";
+
+function CertCard({ c }: { c: Certificate }) {
+  return (
+    <div className="card flex flex-col p-5">
+      <Award className="h-6 w-6 text-muted" aria-hidden="true" />
+      <h4 className="mt-3 text-base font-bold leading-snug">{c.title}</h4>
+      <p className="mt-2 text-sm text-muted">{c.issuer}</p>
+      {c.note && <p className="mt-2 text-xs text-faint">{c.note}</p>}
+      {c.date && <p className="chip mt-4 self-start">{c.date}</p>}
+    </div>
+  );
+}
 
 export function Certificates() {
   return (
@@ -18,12 +35,17 @@ export function Certificates() {
       </h3>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {certificates.map((c) => (
-          <div key={c.title} className="card flex flex-col p-5">
-            <Award className="h-6 w-6 text-muted" aria-hidden="true" />
-            <h4 className="mt-3 text-base font-bold leading-snug">{c.title}</h4>
-            <p className="mt-2 text-sm text-muted">{c.issuer}</p>
-            <p className="chip mt-4 self-start">{c.date}</p>
-          </div>
+          <CertCard key={c.title} c={c} />
+        ))}
+      </div>
+
+      <h3 className="mb-4 mt-12 flex items-center gap-2 text-sm font-bold uppercase tracking-wide">
+        <ScrollText className="h-4 w-4" aria-hidden="true" />
+        Other certificates
+      </h3>
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {otherCertificates.map((c) => (
+          <CertCard key={c.title} c={c} />
         ))}
       </div>
 

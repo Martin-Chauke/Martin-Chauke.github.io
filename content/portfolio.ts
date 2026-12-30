@@ -348,6 +348,21 @@ export const projects: Project[] = [
     },
   },
   {
+    title: "Clean My Neighbourhood",
+    period: "2026 · In progress",
+    description:
+      "Unity game for the USTHB Game Design module — an Algerian neighbourhood cleanup game.",
+    bullets: [
+      "Project manager, game designer and documentation lead; co-authored the Game Design Document.",
+      "Level design, character lineup and Unity build pipeline; 3D assets in Blender.",
+    ],
+    tags: ["Unity", "Blender", "Game Design", "3D"],
+    placeholder: {
+      label: "Screenshot placeholder",
+      hint: "Add a Clean My Neighbourhood gameplay / Unity screenshot (≈1600×1000).",
+    },
+  },
+  {
     title: "Automated Email Tool",
     period: "Jun – Sep 2025",
     description: "Sends personalised HTML emails to more than 2,000 recipients.",
@@ -361,21 +376,6 @@ export const projects: Project[] = [
       alt: "Automated Email Tool title slide",
       width: 1400,
       height: 788,
-    },
-  },
-  {
-    title: "Clean My Neighbourhood",
-    period: "2026 · In progress",
-    description:
-      "Unity game for the USTHB Game Design module — an Algerian neighbourhood cleanup game.",
-    bullets: [
-      "Project manager, game designer and documentation lead; co-authored the Game Design Document.",
-      "Level design, character lineup and Unity build pipeline; 3D assets in Blender.",
-    ],
-    tags: ["Unity", "Blender", "Game Design", "3D"],
-    placeholder: {
-      label: "Screenshot placeholder",
-      hint: "Add a Clean My Neighbourhood gameplay / Unity screenshot (≈1600×1000).",
     },
   },
 ];
@@ -448,7 +448,12 @@ export const skills: SkillCategory[] = [
   },
 ];
 
-export type Certificate = { title: string; issuer: string; date: string };
+export type Certificate = {
+  title: string;
+  issuer: string;
+  date?: string;
+  note?: string;
+};
 
 export const certificates: Certificate[] = [
   {
@@ -476,6 +481,32 @@ export const certificates: Certificate[] = [
     issuer:
       "Zimbabwe Ministry of Higher and Tertiary Education, Innovation, Science and Technology Development",
     date: "Apr 2021",
+  },
+];
+
+export const otherCertificates: Certificate[] = [
+  {
+    title: "Marketing Training, BHL Hackathon 2026 (First Edition)",
+    issuer: "Well Career Coach Moussouni Soumia",
+    date: "Jan 2026",
+    note: "Certificate of Achievement for a comprehensive professional development training in marketing.",
+  },
+  {
+    title: "2025 ALP Community Moderator",
+    issuer: "Aspire Institute",
+    date: "Dec 2025",
+    note: "22 volunteer hours facilitating a global community of 30,000+ participants.",
+  },
+  {
+    title: "2025 Aspire Leaders Program",
+    issuer: "Aspire Institute",
+    date: "Oct 2025",
+    note: "Completed all modules — 40 hours of coursework.",
+  },
+  {
+    title: "Certificate of Recognition — USTHB 50th Anniversary",
+    issuer: "USTHB · Office of the University Rector",
+    note: "For remarkable contribution to commemorating the 50th anniversary of the founding of USTHB.",
   },
 ];
 

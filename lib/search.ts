@@ -4,6 +4,7 @@ import {
   certificates,
   education,
   experience,
+  otherCertificates,
   projects,
   skills,
 } from "@/content/portfolio";
@@ -65,7 +66,13 @@ export const searchIndex: SearchItem[] = [
     ]),
   ),
   ...certificates.map((c, i) =>
-    item(`cert-${i}`, c.title, c.issuer, "Certificates", "#certificates", [c.date]),
+    item(`cert-${i}`, c.title, c.issuer, "Certificates", "#certificates", [c.date ?? ""]),
+  ),
+  ...otherCertificates.map((c, i) =>
+    item(`othercert-${i}`, c.title, c.issuer, "Certificates", "#certificates", [
+      c.date ?? "",
+      c.note ?? "",
+    ]),
   ),
   ...awards.map((a, i) =>
     item(`award-${i}`, a.title, a.issuer, "Awards", "#certificates", [a.date]),
