@@ -120,14 +120,15 @@ export const education: Education[] = [
   {
     school: "University of Science and Technology Houari Boumediene (USTHB)",
     credential:
-      "B.Sc. (State Engineer Degree), Mathematics and Computer Science Engineering — Artificial Intelligence",
+      "B.Sc. (State Engineer Degree), Mathematics and Computer Science Engineering | Artificial Intelligence",
     period: "2024 – 2029 (expected)",
     location: "Algiers, Algeria",
     details: [
-      "Average 13.45/20 (2025/26) and 14.47/20 (2024/25); 120 credits completed.",
+       
     ],
     coursework: [
       "Algorithms",
+      "Information Systems",
       "Databases and Administration",
       "Software Engineering",
       "Compiler Design",
