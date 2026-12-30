@@ -79,9 +79,9 @@ export const hero = {
 export const about = {
   heading: "About me",
   paragraphs: [
-    "I study Mathematics and Computer Science Engineering (Artificial Intelligence) at USTHB in Algiers, building a foundation in algorithms, machine learning and software engineering.",
-    "I co-founded Zirah, a live food-and-culture platform with web and mobile apps, and I develop Ashpix, a fleet-management platform. I enjoy taking a messy real-world problem and shipping something people can actually use.",
-    "My toolkit spans Python and PyTorch for AI, SQL and Apache Spark for data, and Next.js, Flutter and Django REST for products. Outside code I mentor students and speak at student events.",
+    "I'm a Computer Science and Mathematics Engineering student specialising in Artificial Intelligence at USTHB in Algiers. I build intelligent systems that turn data into practical solutions, combining machine learning, data science, software engineering and data engineering to support better decisions and solve real-world problems.",
+    "Through internships and collaborative research, I've worked on predictive analytics in telecommunications, AI-powered medical image segmentation, digital twins and data-quality engineering — taking AI solutions from data preparation and modelling through to deployment. I also co-founded Zirah, a live food-and-culture platform, and develop Ashpix, a fleet-management platform.",
+    "Growing up in Zimbabwe and studying in Algeria has taught me to lead across cultures, embrace diverse perspectives and build environments where people and ideas thrive. I believe the strongest technologists pair technical excellence with integrity, collaboration and service to others — so alongside engineering, I mentor students and speak at student events.",
   ],
   photo: {
     src: "/images/martin-speaking.webp",
@@ -94,6 +94,10 @@ export const about = {
     { label: "University", value: "USTHB · 2024–2029" },
     { label: "Co-founder", value: "Zirah · food & culture" },
     { label: "Focus", value: "AI · Data · Full-stack" },
+    {
+      label: "Research interests",
+      value: "Predictive analytics · Medical imaging · Digital twins · Data quality",
+    },
     { label: "Average", value: "13.45/20 · 2025/26" },
     {
       label: "Languages",
@@ -549,7 +553,7 @@ export const awards: Award[] = [
 
 export const contact = {
   heading: "Let's build something useful.",
-  text: "I'm open to internships, collaborations and interesting problems in AI, data and software. The fastest way to reach me is email.",
+  text: "I'm open to internships, research collaborations and impactful AI, data science or software initiatives. If you'd like to talk about technology, leadership or research, the fastest way to reach me is email.",
   formNote: "This form opens your email app with a draft — no data is stored.",
 } as const;
 
