@@ -259,6 +259,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Clean My Neighbourhood",
+    period: "Nov 2026 – Present",
+    description:
+      "Unity game for the USTHB Game Design module — an Algerian neighbourhood cleanup game.",
+    bullets: [
+      "Project manager, game designer and documentation lead; co-authored the Game Design Document.",
+      "Level design, character lineup and Unity build pipeline; 3D assets in Blender.",
+    ],
+    tags: ["Unity", "Blender", "Game Design", "3D"],
+    placeholder: {
+      label: "Screenshot placeholder",
+      hint: "Add a Clean My Neighbourhood gameplay / Unity screenshot (≈1600×1000).",
+    },
+  },
+  {
     title: "Ashpix Fleet Management",
     period: "Jul 2026 – Present",
     description:
@@ -345,21 +360,6 @@ export const projects: Project[] = [
       alt: "MatXSense structural health monitoring dashboard",
       width: 1600,
       height: 780,
-    },
-  },
-  {
-    title: "Clean My Neighbourhood",
-    period: "2026 · In progress",
-    description:
-      "Unity game for the USTHB Game Design module — an Algerian neighbourhood cleanup game.",
-    bullets: [
-      "Project manager, game designer and documentation lead; co-authored the Game Design Document.",
-      "Level design, character lineup and Unity build pipeline; 3D assets in Blender.",
-    ],
-    tags: ["Unity", "Blender", "Game Design", "3D"],
-    placeholder: {
-      label: "Screenshot placeholder",
-      hint: "Add a Clean My Neighbourhood gameplay / Unity screenshot (≈1600×1000).",
     },
   },
   {
