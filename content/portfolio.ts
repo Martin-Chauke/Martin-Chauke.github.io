@@ -179,7 +179,7 @@ export const experience: Experience[] = [
       "Co-founded and developed a live food-and-culture platform with web (Next.js) and mobile (Flutter) applications, serving 180+ users.",
       "Built content discovery, messaging, meal planning, shopping lists and social sharing.",
     ],
-    tags: ["Next.js", "Flutter"],
+    tags: ["Next.js","Java","Flutter","Docker", "PostgreSQL", "Supabase", "Redis", "Vercel"],
   },
   {
     role: "Data Scientist Intern",
