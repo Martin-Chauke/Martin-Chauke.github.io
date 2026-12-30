@@ -5,9 +5,9 @@ export const site = {
   email: "chaukemartin1301@gmail.com",
   location: "Algiers, Algeria",
   resume: "/cv/Martin_Chauke_CV.pdf",
-  title: "Martin Chauke — AI & Software Engineer",
+  title: "Martin Chauke ● AI & Software Engineer",
   description:
-    "AI engineering student at USTHB and co-founder of Zirah. I build with AI and maths — machine learning, data engineering and full-stack products.",
+    "Maths & CS Eng (AI specialisation) at USTHB and co-founder of Zirah. I build with AI and maths, machine learning, data engineering and full-stack products.",
   keywords: [
     "Martin Chauke",
     "AI engineer",
@@ -65,7 +65,7 @@ export const hero = {
   name: "Martin Chauke",
   headline: "I build with AI & maths",
   intro:
-    "AI engineering student at USTHB and co-founder of Zirah, a food-and-culture platform.",
+    "Maths & CS Eng (AI specialisation) at USTHB and co-founder of Zirah, a food-and-culture platform.",
   primaryCta: { label: "Download CV", href: site.resume },
   secondaryCta: { label: "About me", href: "#about" },
   portrait: {
@@ -80,8 +80,8 @@ export const about = {
   heading: "About me",
   paragraphs: [
     "I'm a Computer Science and Mathematics Engineering student specialising in Artificial Intelligence at USTHB in Algiers. I build intelligent systems that turn data into practical solutions, combining machine learning, data science, software engineering and data engineering to support better decisions and solve real-world problems.",
-    "Through internships and collaborative research, I've worked on predictive analytics in telecommunications, AI-powered medical image segmentation, digital twins and data-quality engineering — taking AI solutions from data preparation and modelling through to deployment. I also co-founded Zirah, a live food-and-culture platform, and develop Ashpix, a fleet-management platform.",
-    "Growing up in Zimbabwe and studying in Algeria has taught me to lead across cultures, embrace diverse perspectives and build environments where people and ideas thrive. I believe the strongest technologists pair technical excellence with integrity, collaboration and service to others — so alongside engineering, I mentor students and speak at student events.",
+    "Through internships and collaborative research, I've worked on predictive analytics in telecommunications, AI-powered medical image segmentation, digital twins and data-quality engineering, taking AI solutions from data preparation and modelling through to deployment. I also co-founded Zirah, a live food-and-culture platform, and develop Ashpix, a fleet-management platform.",
+    "Growing up in Zimbabwe and studying in Algeria has taught me to lead across cultures, embrace diverse perspectives and build environments where people and ideas thrive. I believe the strongest technologists pair technical excellence with integrity, collaboration and service to others. So alongside engineering, I mentor students and speak at student events.",
   ],
   photo: {
     src: "/images/martin-speaking.webp",
@@ -137,7 +137,7 @@ export const education: Education[] = [
   },
   {
     school: "University of Algiers 1",
-    credential: "French Language Studies — CEFR Initiation",
+    credential: "French Language Studies| CEFR Initiation",
     period: "2023 – 2024",
     location: "Algiers, Algeria",
     details: [
@@ -150,9 +150,9 @@ export const education: Education[] = [
     period: "2021 – 2022",
     location: "Beitbridge, Zimbabwe",
     details: [
-      "Four A grades in Mechanical Mathematics, Chemistry, Physics and Pure Mathematics (ZIMSEC, Nov 2022).",
+      "Four A grades in Mechanical Mathematics(self-taught), Chemistry, Physics and Pure Mathematics (ZIMSEC, Nov 2022).",
       "Best Student and Record Breaker Award in Pure Sciences, 2022.",
-      "O-Level (2020): 10 subjects — 8 A, 1 B, 1 C; Best Student Award.",
+      "O-Level (2020): 10 subjects i.e 8 A, 1 B, 1 C; Best Student Award.",
     ],
   },
 ];
@@ -505,10 +505,10 @@ export const otherCertificates: Certificate[] = [
     title: "2025 Aspire Leaders Program",
     issuer: "Aspire Institute",
     date: "Oct 2025",
-    note: "Completed all modules — 40 hours of coursework.",
+    note: "Completed all modules, 40 hours of coursework.",
   },
   {
-    title: "Certificate of Recognition — USTHB 50th Anniversary",
+    title: "Certificate of Recognition | USTHB 50th Anniversary",
     issuer: "USTHB · Office of the University Rector",
     note: "For remarkable contribution to commemorating the 50th anniversary of the founding of USTHB.",
   },
@@ -528,7 +528,7 @@ export const awards: Award[] = [
     date: "2024 – Present",
   },
   {
-    title: "Certificate of Excellence — Innovation & Community Development",
+    title: "Certificate of Excellence | Innovation & Community Development",
     issuer: "Association of Zimbabwean Students in Algeria",
     date: "Aug 2026",
   },
@@ -539,13 +539,13 @@ export const awards: Award[] = [
   },
   {
     title:
-      "Certificate of Appreciation — Speaker, International Student Orientation Week 2026",
+      "Certificate of Appreciation | Speaker, International Student Orientation Week 2026",
     issuer: "G7SS Algeria Chapter",
     date: "Sep 2026",
   },
   {
     title:
-      "Certificate of Appreciation — Career & Personal Development Mentor 2025/2026",
+      "Certificate of Appreciation | Career & Personal Development Mentor 2025/2026",
     issuer: "Mora Mentorship Platform",
     date: "Oct 2026",
   },
@@ -554,10 +554,10 @@ export const awards: Award[] = [
 export const contact = {
   heading: "Let's build something useful.",
   text: "I'm open to internships, research collaborations and impactful AI, data science or software initiatives. If you'd like to talk about technology, leadership or research, the fastest way to reach me is email.",
-  formNote: "This form opens your email app with a draft — no data is stored.",
+  formNote: "This form opens your email app with a draft, no data is stored.",
 } as const;
 
 export const footer = {
-  tagline: "AI engineering student · Co-founder of Zirah · Algiers, Algeria",
-  copyright: "© 2026 Martin Chauke. Built with Next.js.",
+  tagline: "AI Engineer in Progress   · Co-founder of Zirah · Algiers, Algeria",
+  copyright: "© 2026 Martin Chauke. In a world of opinions, I prefer numbers.",
 } as const;
